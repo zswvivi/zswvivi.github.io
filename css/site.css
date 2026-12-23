@@ -546,7 +546,7 @@ html[lang^="zh"] .hero-lead {
 /* Editorial Sections */
 .section {
   padding-top: 2.75rem;
-  margin-top: 0.5rem;
+  margin-top: 2.25rem;
   border-top: 1px solid var(--rule);
 }
 
