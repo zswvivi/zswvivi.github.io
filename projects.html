@@ -1,184 +1,329 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <!-- Metadata for the Webpage -->
   <meta charset="utf-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Shiwei Zhang, Ph.D.</title>
+  <title>Projects — Shiwei Zhang, Ph.D.</title>
+  <meta name="description" content="Selected products and AI/NLP projects by Shiwei Zhang (张世伟): JadeSignal, Yusinan, LightMagic AIGC pipelines, ARDC search study, Chinese Medical T5, EHR diagnosis, and symptom detection.">
+  <link rel="canonical" href="https://zswvivi.github.io/projects.html">
+  <link rel="alternate" hreflang="en" href="https://zswvivi.github.io/projects.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://zswvivi.github.io/zh/projects.html">
 
-  <!-- Favicons -- We recommend this site for generating favicons: https://www.favicon-generator.org/ -->
-  <link rel="apple-touch-icon" sizes="57x57" href="favicons/apple-icon-57x57.png">
-  <link rel="apple-touch-icon" sizes="60x60" href="favicons/apple-icon-60x60.png">
-  <link rel="apple-touch-icon" sizes="72x72" href="favicons/apple-icon-72x72.png">
-  <link rel="apple-touch-icon" sizes="76x76" href="favicons/apple-icon-76x76.png">
-  <link rel="apple-touch-icon" sizes="114x114" href="favicons/apple-icon-114x114.png">
-  <link rel="apple-touch-icon" sizes="120x120" href="favicons/apple-icon-120x120.png">
-  <link rel="apple-touch-icon" sizes="144x144" href="favicons/apple-icon-144x144.png">
-  <link rel="apple-touch-icon" sizes="152x152" href="favicons/apple-icon-152x152.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="favicons/apple-icon-180x180.png">
-  <link rel="icon" type="image/png" sizes="192x192" href="favicons/android-icon-192x192.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Projects — Shiwei Zhang, Ph.D.">
+  <meta property="og:description" content="JadeSignal, Yusinan, AIGC storyboard &amp; image pipelines, and applied NLP projects across research data discovery and healthcare.">
+  <meta property="og:url" content="https://zswvivi.github.io/projects.html">
+  <meta property="og:image" content="https://zswvivi.github.io/img/web/og-card.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/svg+xml" href="favicons/favicon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="favicons/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="96x96" href="favicons/favicon-96x96.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="favicons/favicon-16x16.png">
-  <meta name="msapplication-TileColor" content="#ffffff">
-  <meta name="msapplication-TileImage" content="favicons/ms-icon-144x144.png">
-  <meta name="theme-color" content="#ffffff">
+  <link rel="apple-touch-icon" sizes="180x180" href="favicons/apple-icon-180x180.png">
+  <meta name="theme-color" content="#F9F8F4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141412" media="(prefers-color-scheme: dark)">
 
-  <!-- Bootstrap CSS files-->
-  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css" integrity="sha384-HSMxcRTRxnN+Bdg0JdbxYKrThecOKuH5zCYotlSAcp1+c8xmyTe9GYg1l9a69psu" crossorigin="anonymous">
-
-  <!-- jQuery UI CSS (optional) -->
-  <link rel="stylesheet" href="https://ajax.googleapis.com/ajax/libs/jqueryui/1.12.1/themes/smoothness/jquery-ui.css">
-
-  <!-- Google web fonts -->
-  <link rel="preconnect" href="https://fonts.gstatic.com">
-  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
-
-  <!-- Font Awesome Web Icons -->
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css" integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
-
-  <!-- Academicons Courtesy of https://jpswalsh.github.io/academicons/ -->
-  <link rel="stylesheet" href="https://cdn.rawgit.com/jpswalsh/academicons/master/css/academicons.min.css">
-
-  <!-- Local styles -->
-  <link rel="stylesheet" href="css/main.css">
-
-  <style>
-    .panel-body {
-      background-color: #f6f7fb;
-    }
-
-    #projects .panel:hover {
-      box-shadow: 3px 3px 10px lightgray;
-    }
-
-    .panel-title {
-      font-weight: bold !important;
-    }
-  </style>
-
+  <script>(function(){try{var t=localStorage.getItem("site-theme");if(t==="light"||t==="dark"){document.documentElement.setAttribute("data-theme",t);}}catch(e){}})();</script>
+  <link rel="stylesheet" href="css/site.css">
 </head>
-
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <!-- navbar include -->
-  <div id="navbar-include"></div>
-
-  <div class="spacer-div-3 hidden-xs hidden-xs"></div>
-
-  <!-- Main content    -->
-  <div id="main-container" class="container">
-
-    <div class="row">
-      <div class="col-sm-12">
-        <h1>Projects</h1>
-        <p>The NLP projects listed below encompass both my current work and the work I have undertaken over the past three years.</p>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-brand" href="index.html">
+        <span>Shiwei Zhang</span>
+        <span class="brand-sub" lang="zh-Hans">张世伟</span>
+      </a>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="research.html">Research</a>
+          <a href="projects.html" aria-current="page">Projects</a>
+          <a href="arts.html">Arts</a>
+        </nav>
+        <div class="header-controls">
+          <a class="lang-switch" href="zh/projects.html" lang="zh-Hans" hreflang="zh-Hans" aria-label="Switch to Simplified Chinese">中文</a>
+          <button
+            id="theme-toggle"
+            class="theme-toggle"
+            type="button"
+            aria-label="Switch to dark mode"
+            data-label-light="Switch to light mode"
+            data-label-dark="Switch to dark mode"
+          >
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+            </svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+            </svg>
+          </button>
+        </div>
       </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+
+      <header class="page-header">
+        <h1>Projects</h1>
+        <p class="page-intro">
+          Current independent products alongside selected AIGC engineering and applied NLP systems built across industry and academic research.
+        </p>
+      </header>
+
+      <!-- Project 1: JadeSignal -->
+      <article class="project-article" id="jadesignal">
+        <div class="project-header">
+          <div class="project-meta">2025.08 – Present</div>
+          <div>
+            <h2 class="project-title">JadeSignal &amp; Yusinan</h2>
+            <p class="project-sub">Founder &amp; builder · AI-assisted industry and macro research</p>
+          </div>
+        </div>
+
+        <div class="project-body">
+          <aside class="project-aside">
+            <ul class="project-aside-links">
+              <li><a href="https://jadesignal.ai" rel="noopener">jadesignal.ai &nearr;</a></li>
+              <li><a href="https://yusinan.com" rel="noopener">yusinan.com &nearr;</a></li>
+            </ul>
+          </aside>
+
+          <div class="project-content">
+            <figure class="project-figure">
+              <a href="https://jadesignal.ai" rel="noopener" aria-label="Open JadeSignal">
+                <picture>
+                  <source srcset="img/web/jadesignal-home.webp" type="image/webp">
+                  <img src="img/web/jadesignal-home.jpg" alt="JadeSignal homepage displaying recent research briefs, featured deep research, and sector index" width="1440" height="900" fetchpriority="high">
+                </picture>
+              </a>
+              <figcaption>Live snapshot of jadesignal.ai (December 2026) showing the editorial front page with research briefs and deep research.</figcaption>
+            </figure>
+
+            <p>
+              <strong>JadeSignal</strong> (<a href="https://jadesignal.ai" rel="noopener">jadesignal.ai</a>) is an AI-assisted industry and macro research site built for general readers. It covers 10 industries and macroeconomics across three progressive layers: <em>news signals</em>, <em>research briefs</em>, and <em>deep research</em>.
+            </p>
+            <p>
+              Multiple large language models divide drafting and independent verification, placing emphasis on primary sources, date stamps, and explicit caveats rather than unsupported summaries. Readers can also ask follow-up questions grounded in published site materials via "Xiaonan" (<span lang="zh-Hans">小南</span>).
+            </p>
+            <p>
+              Alongside JadeSignal, I also created <strong>Yusinan</strong> (<span lang="zh-Hans">御司南</span>, <a href="https://yusinan.com" rel="noopener">yusinan.com</a>), an AI-assisted industry information site tailored for readers in mainland China.
+            </p>
+
+            <div class="project-facts" aria-label="Public site scale as of December 23, 2026">
+              <div>
+                <span class="fact-value">10</span>
+                <span class="fact-label">Industries + macro</span>
+              </div>
+              <div>
+                <span class="fact-value">118</span>
+                <span class="fact-label">Research questions</span>
+              </div>
+              <div>
+                <span class="fact-value">470+</span>
+                <span class="fact-label">Research briefs</span>
+              </div>
+              <div>
+                <span class="fact-value">200+</span>
+                <span class="fact-label">Company pages</span>
+              </div>
+            </div>
+
+            <p class="project-disclaimer">
+              Public page counts as of December 23, 2026. All published materials are for informational purposes only and do not constitute investment advice.
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 2: LightMagic AIGC -->
+      <article class="project-article" id="lightmagic">
+        <div class="project-header">
+          <div class="project-meta">2023.11 – 2025.08</div>
+          <div>
+            <h2 class="project-title">Long-Form Storyboard Agent &amp; AIGC Image Pipeline</h2>
+            <p class="project-sub">AIGC Algorithm Engineer · LightMagic Technology (<span lang="zh-Hans">光魔科技</span>), Shenzhen</p>
+          </div>
+        </div>
+
+        <div class="project-body">
+          <aside class="project-aside">
+            <p>Products:<br>BaiRiMeng (<span lang="zh-Hans">白日梦</span>)<br>MagicLight</p>
+          </aside>
+
+          <div class="project-content">
+            <p>
+              <strong>Story-to-storyboard agent:</strong> Built an LLM agent workflow that automatically breaks long-form stories into structured storyboards and visual generation prompts.
+            </p>
+            <p>
+              <strong>Latency &amp; cost engineering:</strong> Refactored and parallelized the generation workflow, cutting end-to-end processing time from 20 minutes down to an average of around 30 seconds. Introduced multi-model collaboration and routing that reduced model costs by more than 75%.
+            </p>
+            <p>
+              <strong>Deployment:</strong> Productionized image-editing algorithms in ComfyUI and deployed workloads across AWS and Volcengine to support BaiRiMeng and its international version MagicLight.
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 3: ARDC / RDA -->
+      <article class="project-article" id="ardc-rda">
+        <div class="project-header">
+          <div class="project-meta">2023.03 – 2023.09</div>
+          <div>
+            <h2 class="project-title">ARDC User Study of Data Discovery: RDA Search Log &amp; Survey Analysis</h2>
+            <p class="project-sub">Research Associate · RMIT University &amp; Australian Research Data Commons (ARDC)</p>
+          </div>
+        </div>
+
+        <div class="project-body">
+          <aside class="project-aside">
+            <ul class="project-aside-links">
+              <li><a href="img/Utilising%20a%20Large%20Language%20Model%20to%20Annotate%20Subject%20Metadata.pdf">DCMI 2023 slides</a></li>
+            </ul>
+          </aside>
+
+          <div class="project-content">
+            <figure class="project-figure">
+              <img src="img/web/proj-rda.webp" alt="Research Data Australia search interface and ANZSRC LLM query classification prompt" width="1280" height="909" loading="lazy">
+              <figcaption>Research Data Australia portal and prompt design for classifying user queries into ANZSRC-FoR subject divisions.</figcaption>
+            </figure>
+
+            <p>
+              <strong>Objective:</strong> Analyzed four datasets from Research Data Australia (RDA)—portal search logs, Google Search Console queries leading users to RDA, user surveys, and RDA collection records—to evaluate content alignment and search quality.
+            </p>
+            <p>
+              <strong>Approach:</strong> Categorized search queries and collection records into top-level ANZSRC-FoR divisions using a large language model with customized few-shot prompts to map user information needs. To evaluate retrieval quality, compared top-ten matched records across survey queries that produced clicks/views versus zero-click queries.
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 4: Chinese Medical T5 -->
+      <article class="project-article" id="chinese-medical-t5">
+        <div class="project-header">
+          <div class="project-meta">2021 – 2023</div>
+          <div>
+            <h2 class="project-title">Chinese Medical T5</h2>
+            <p class="project-sub">Applied Medical NLP Researcher · Tencent Jarvis Lab</p>
+          </div>
+        </div>
+
+        <div class="project-body">
+          <aside class="project-aside">
+            <ul class="project-aside-links">
+              <li><a href="https://huggingface.co/spaces/zswvivi/ChineseMedicalT5" rel="noopener">Hugging Face demo &nearr;</a></li>
+            </ul>
+          </aside>
+
+          <div class="project-content">
+            <figure class="project-figure">
+              <img src="img/web/proj-cmt5.webp" alt="Chinese Medical T5 multi-task text-to-text prefix schema and interactive web demo interface" width="1280" height="1178" loading="lazy">
+              <figcaption>Unified text-to-text task formatting across medical classification, NER, QA, dialogue, and report generation.</figcaption>
+            </figure>
+
+            <p>
+              <strong>Objective:</strong> Leveraged both annotated and general medical corpora to train a multi-task generative model capable of sharing knowledge across related Chinese medical NLP tasks where labeled data is scarce.
+            </p>
+            <p>
+              <strong>Challenges:</strong> Formulating heterogeneous tasks into a unified text-to-text schema, enforcing strict output formats for structured tasks, and converting free-form medical texts into usable training examples.
+            </p>
+            <p>
+              <strong>Approach:</strong> Iteratively refined task prefixes and text-to-text templates based on task similarity and evaluation results, paired with steerable decoding techniques including constrained beam search, contrastive search, logit-based token selection, and post-processing.
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 5: Medical Diagnosis via EHR -->
+      <article class="project-article" id="ehr-diagnosis">
+        <div class="project-header">
+          <div class="project-meta">2021 – 2023</div>
+          <div>
+            <h2 class="project-title">Medical Diagnosis Utilizing Electronic Health Records (EHR)</h2>
+            <p class="project-sub">Applied Medical NLP Researcher · Tencent Jarvis Lab</p>
+          </div>
+        </div>
+
+        <div class="project-body">
+          <aside class="project-aside">
+            <p>Contrastive sentence embeddings for clinical retrieval</p>
+          </aside>
+
+          <div class="project-content">
+            <figure class="project-figure">
+              <img src="img/web/proj-ehr.webp" alt="Self-diagnosis system workflow and contrastive sentence embedding architecture for EHR disease prediction" width="1280" height="643" loading="lazy">
+              <figcaption>Contrastive sentence-embedding retrieval comparing incoming self-diagnosis EHR summaries against historical records.</figcaption>
+            </figure>
+
+            <p>
+              <strong>Objective:</strong> Forecast potential illnesses from electronic health records generated by a question-and-answer self-diagnosis interface.
+            </p>
+            <p>
+              <strong>Challenges:</strong> Multi-hospital EHR training records exhibit wide stylistic variation and noise, cover only a few hundred conditions, and are heavily imbalanced across diseases.
+            </p>
+            <p>
+              <strong>Approach:</strong> Used contrastive sentence-embedding learning to project EHRs into a shared vector space. Predictions are made by matching new EHRs against historical records, offering transparent nearest-neighbor interpretability and straightforward updates when new clinical data arrives without full retraining.
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 6: Medical Symptom Detection -->
+      <article class="project-article" id="symptom-detection">
+        <div class="project-header">
+          <div class="project-meta">2021 – 2022</div>
+          <div>
+            <h2 class="project-title">Detection of Medical Symptoms in User Queries</h2>
+            <p class="project-sub">Applied Medical NLP Researcher · Tencent Jarvis Lab · KDD 2022</p>
+          </div>
+        </div>
+
+        <div class="project-body">
+          <aside class="project-aside">
+            <ul class="project-aside-links">
+              <li><a href="img/Medical_Symptom_Detection.pdf">KDD 2022 paper</a></li>
+              <li><a href="https://github.com/zswvivi/bihardnce" rel="noopener">GitHub code &nearr;</a></li>
+            </ul>
+          </aside>
+
+          <div class="project-content">
+            <figure class="project-figure">
+              <img src="img/web/proj-sym.webp" alt="Patient pre-consultation symptom query UI and bi-directional hard-negative contrastive text matching pipeline" width="1280" height="518" loading="lazy">
+              <figcaption>Formulating colloquial patient symptom extraction as bi-directional hard-negative contrastive text matching.</figcaption>
+            </figure>
+
+            <p>
+              <strong>Objective:</strong> Accurately identify medical symptoms from colloquial user queries during intelligent pre-consultation.
+            </p>
+            <p>
+              <strong>Challenges:</strong> Patients typically describe symptoms in everyday, subjective language rather than standardized clinical terminology, limiting traditional named-entity and normalization pipelines.
+            </p>
+            <p>
+              <strong>Approach:</strong> Reframed symptom detection as a text-matching retrieval problem rather than rigid concept normalization, training a contrastive encoder with bi-directional hard-negative mining. Published at KDD 2022.
+            </p>
+          </div>
+        </div>
+      </article>
 
     </div>
+  </main>
 
-    <div class="row push-down-2" id="projects">
-
-    <!-- If you don't want the cards to be links, simply remove the {data-url='some link'} attribute -->
-
-
-        <div class="col-sm-12 col-md-12">
-      		<div class="panel panel-default pointer" data-url="https://google.com">
-      			<div class="panel-heading proj-1">
-      			</div>
-      			<div class="panel-body">
-              <h5>ARDC User Study of Data Discovery: RDA search log and survey analysis</h5>
-              <p><strong>The objective: </strong> The purpose of this project is to perform data analysis on four different types of datasets obtained from Research Data Australia (RDA). These datasets include RDA search logs, which record user interactions during data searches on RDA, Google logs from the Google console that show queries leading Google users to RDA, RDA surveys conducted on the RDA portal, and RDA collection records available in the RDA catalog. Through this data analysis, our goal is to determine the alignment of content and the quality of searches on RDA.</p>
-              <p><strong>Our approach: </strong> To analyze content alignment, we categorized queries into top-level ANZSRC-FoR categories. We employed a large language model (LLM) and developed a customized prompt to classify various types of queries, including RDA search queries, Google queries, RDA survey queries, and RDA collection records. Our goal was to identify the specific information sought by users.  To assess search quality, we manually selected queries submitted by survey participants. We divided them into two groups: the first group consisted of queries that resulted in at least one click or a record/page view from a search result, while the second group included queries that did not generate any clicks. For each query, we analyzed the top ten matched records listed in the search log to evaluate their relevance to the corresponding query. </p>
-
-</div>
-      		</div>
-      	</div>
-
-      	<div class="col-sm-12 col-md-12">
-      		<div class="panel panel-default pointer" data-url="https://google.com">
-      			<div class="panel-heading proj-2">
-      			</div>
-      			<div class="panel-body">
-              <h5>Chinese Medical T5</h5>
-               <p><strong>The objective: </strong> This project is to utilize diverse medical text resources, such as annotated medical text and general medical text, to train a generative model capable of performing multiple tasks. One of the biggest hurdles in medical natural language processing (NLP) is the scarcity of labeled medical data. Furthermore, effectively sharing knowledge across various medical tasks remains a difficult problem. Thus, this project aims to enhance the performance of related tasks by promoting knowledge sharing between them.</p>
-              <p><strong>The challenges: </strong> Firstly, designing each task in a text-to-text format to enable the model to comprehend the relationships among various knowledge elements. Secondly, each task requires a distinct output format, and some tasks necessitate strict adherence to the output format. Finally, converting free-format medical texts into a text-to-text format to effectively leverage the knowledge contained within them poses a significant challenge.</p>
-              <p><strong>Our approach: </strong> We adopt an approach that involves the constant refinement of the task prefix and text-to-text format through an analysis of task similarities and differences as well as experimental outcomes. To control the generated output, we utilize several techniques for steerable generation, including constrained beam search, contrastive search, word selection through logits, and post-processing methods. </p>
-              <p><strong>Demo: </strong>  <a href="https://huggingface.co/spaces/zswvivi/ChineseMedicalT5">ChineseMedicalT5</a> is deployed on HuggingFace.</p> 
-      		</div>
-      	</div>
-
-      	<div class="col-sm-12 col-md-12">
-      		<div class="panel panel-default pointer" data-url="https://google.com">
-      			<div class="panel-heading proj-3">
-      			</div>
-      			<div class="panel-body">
-              <h5>Medical diagnosis utilizing electronic health records (EHR)</h5>
-               <p><strong>The objective: </strong> This task is to utilize an EHR (Electronic Health Record) generated by our self-diagnosis program that gathers information from users through a question-and-answer interface, in order to forecast potential illnesses. </p>
-              <p><strong>The challenges: </strong> The EHRs used to train the model have been collected from multiple hospitals, resulting in variations in writing styles and the presence of noisy data. In addition, the training data set only encompasses a few hundred illnesses, and the data is not evenly distributed.</p>
-              <p><strong>Our approach: </strong> The sentence embedding-based approach we employ offers several benefits, including improved interpretability and the ability to easily incorporate new data without requiring the model to be retrained from the beginning. Our approach to sentence embedding learning involves contrastive learning, allowing our model to represent EHRs as high-dimensional vectors. Predictions are then made by assessing the connections between new EHRs and historical EHRs in a high-dimensional space based on sentence embeddings. </p>
-              <p><strong>Demo: </strong> is coming soon.</p> 
-      		</div>
-      	</div>
-
-        <div class="col-sm-12 col-md-12">
-      		<div class="panel panel-default pointer" data-url="https://google.com">
-      			<div class="panel-heading proj-4">
-      			</div>
-      			<div class="panel-body">
-              <h5>Detection of Medical Symptoms in User Queries</h5>
-               <p><strong>The objective: </strong> The aim of this project is to develop a model that can accurately identify medical symptoms within user queries.</p>
-              <p><strong>The challenges: </strong> User queries often contain colloquial language, making it difficult to extract symptoms using traditional methods.
-Many users tend to describe their symptoms based on their personal feelings, rather than using medical terminology, which can be challenging for symptom detector to extract symptoms.</p>
-              <p><strong>Our approach: </strong> Given that medical queries frequently contain informal language, we have formulated the task of symptom detection as a retrieval problem, as opposed to a normalization issue based on medical concepts. Our method for detecting symptoms utilizes a contrastive learning model with a hard negative mining technique. </p>
-              <p><strong>Publication: </strong><a href="/img/Medical_Symptom_Detection.pdf"> paper</a> is published at KDD 2022.</p> 
-      		</div>
-      	</div>
-
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Shiwei Zhang</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="research.html">Research</a>
+        <a href="arts.html">Arts</a>
+        <a href="mailto:dr.shiwei.zhang@gmail.com">Email</a>
+        <a href="zh/projects.html" lang="zh-Hans">简体中文</a>
       </div>
-      <!-- row -->
+    </div>
+  </footer>
 
-  </div>
-
-  <!-- Back-to-top button -->
-  <a role="button" id="topper" data-toggle="tooltip" data-placement="top" title="Top" class="btn scroll-link" href="#top"><i class="fa fa-fw fa-2x fa-caret-up" aria-hidden="true"></i></a>
-
-  <!-- footer include -->
-  <div w3-include-html="footer.html"></div>
-
-  <!-- jQuery -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
-
-  <!-- Bootstrap JS Library -->
-  <script src="https://stackpath.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js" integrity="sha384-aJ21OjlMXNL5UyIl/XNwTMqvzeRMZH2w8c5cRVpzpU8Y5bApTppSuUkhZXN0VxHd" crossorigin="anonymous"></script>
-
-  <!-- html file include script | used for navbar and footer -->
-  <script src="js/w3data.js"></script>
-  <script>
-    w3IncludeHTML()
-  </script>
-
-  <!-- Local scripts -->
-  <script src="js/main.js"></script>
-
-  <script>
-
-  $(document).ready(function() {
-
-    $("#navbar-include").load("navbar.html", function() {
-
-      $("#home").removeClass("active");
-      $("#projects").addClass("active");
-
-    });
-
-  });
-
-
-  </script>
-
+  <script src="js/site.js" defer></script>
 </body>
-
 </html>

@@ -1,158 +1,338 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <!-- Metadata for the Webpage -->
   <meta charset="utf-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Shiwei Zhang, Ph.D.</title>
+  <title>Research &amp; Publications — Shiwei Zhang, Ph.D.</title>
+  <meta name="description" content="Research interests, publications (KDD, COLING, SIGIR, ECML-PKDD, ICDM, IP&amp;M Best Paper), and Ph.D. dissertation of Shiwei Zhang (张世伟).">
+  <link rel="canonical" href="https://zswvivi.github.io/research.html">
+  <link rel="alternate" hreflang="en" href="https://zswvivi.github.io/research.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://zswvivi.github.io/zh/research.html">
 
-  <!-- Favicons -- We recommend this site for generating favicons: https://www.favicon-generator.org/ -->
-  <link rel="apple-touch-icon" sizes="57x57" href="favicons/apple-icon-57x57.png">
-  <link rel="apple-touch-icon" sizes="60x60" href="favicons/apple-icon-60x60.png">
-  <link rel="apple-touch-icon" sizes="72x72" href="favicons/apple-icon-72x72.png">
-  <link rel="apple-touch-icon" sizes="76x76" href="favicons/apple-icon-76x76.png">
-  <link rel="apple-touch-icon" sizes="114x114" href="favicons/apple-icon-114x114.png">
-  <link rel="apple-touch-icon" sizes="120x120" href="favicons/apple-icon-120x120.png">
-  <link rel="apple-touch-icon" sizes="144x144" href="favicons/apple-icon-144x144.png">
-  <link rel="apple-touch-icon" sizes="152x152" href="favicons/apple-icon-152x152.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="favicons/apple-icon-180x180.png">
-  <link rel="icon" type="image/png" sizes="192x192" href="favicons/android-icon-192x192.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Research &amp; Publications — Shiwei Zhang, Ph.D.">
+  <meta property="og:description" content="Publications in NLP, medical AI, product QA, and text classification, plus Ph.D. dissertation from RMIT University.">
+  <meta property="og:url" content="https://zswvivi.github.io/research.html">
+  <meta property="og:image" content="https://zswvivi.github.io/img/web/og-card.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/svg+xml" href="favicons/favicon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="favicons/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="96x96" href="favicons/favicon-96x96.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="favicons/favicon-16x16.png">
-  <meta name="msapplication-TileColor" content="#ffffff">
-  <meta name="msapplication-TileImage" content="favicons/ms-icon-144x144.png">
-  <meta name="theme-color" content="#ffffff">
+  <link rel="apple-touch-icon" sizes="180x180" href="favicons/apple-icon-180x180.png">
+  <meta name="theme-color" content="#F9F8F4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141412" media="(prefers-color-scheme: dark)">
 
-  <!-- Bootstrap CSS files-->
-  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css" integrity="sha384-HSMxcRTRxnN+Bdg0JdbxYKrThecOKuH5zCYotlSAcp1+c8xmyTe9GYg1l9a69psu" crossorigin="anonymous">
-
-  <!-- jQuery UI CSS (optional) -->
-  <link rel="stylesheet" href="https://ajax.googleapis.com/ajax/libs/jqueryui/1.12.1/themes/smoothness/jquery-ui.css">
-
-  <!-- Google web fonts -->
-  <link rel="preconnect" href="https://fonts.gstatic.com">
-  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
-
-  <!-- Font Awesome Web Icons -->
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css" integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
-
-  <!-- Academicons Courtesy of https://jpswalsh.github.io/academicons/ -->
-  <link rel="stylesheet" href="https://cdn.rawgit.com/jpswalsh/academicons/master/css/academicons.min.css">
-
-  <!-- Local styles -->
-  <link rel="stylesheet" href="css/main.css">
-
+  <script>(function(){try{var t=localStorage.getItem("site-theme");if(t==="light"||t==="dark"){document.documentElement.setAttribute("data-theme",t);}}catch(e){}})();</script>
+  <link rel="stylesheet" href="css/site.css">
 </head>
-
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <!-- navbar include -->
-  <div id="navbar-include"></div>
-
-  <div class="spacer-div-3 hidden-xs hidden-xs"></div>
-
-  <!-- Main content    -->
-  <div id="main-container" class="container">
-
-    <div class="row">
-      <div class="col-sm-12">
-        <h1>Research</h1>
-        <p><strong>My current research interests: </strong> The scaling law predicts that as computation resources increase, AI systems' capabilities will also increase [1]. AI performance in many tasks is on par with or even surpasses human-level ability. As AI continues to advance, it has the potential to impact our lives and society in numerous ways. Leveraging large language models (LLMs) or other foundation models may become the predominant machine learning approach for solving problems in various domains. Therefore, it is crucial to conduct research on AI safety, reliability, and interpretability to ensure that these systems are robustly trustworthy and reliable. At present, my research encompasses researching various aspects of AI systems such as fine-tuning models, steerable text generation, and explainable AI:</p>
-        <!-- List of Research interests -->
-        <ul class="push-down-1 list-unstyled">
-          <li><strong>1. Multi-task fine-tuning</strong>&mdash; AI systems are often trained in two stages: pre-training and fine-tuning. The fine-tuning methods for LLMs are more likely to be used to align AI systems with human values and intentions instead of improving performance, like reinforcement learning from human feedback (RLHF)[2] and reinforcement learning from AI feedback (RLAIF)[3]. These methods basically aim to update the model's pre-trained conditional probability of language towards human intent or value. I am interested in fine-tuning LLMs using resources from interconnected tasks, such as medicine-related tasks. This approach is expected to improve the reliability of LLMs in specific domains by transferring or sharing in-domain knowledge across related tasks, ultimately increasing the conditional probability of correct knowledge.</li>
-          <li><strong>2. Steerable text generation</strong>&mdash; As AI systems become more capable, the challenge of directing them to generate content that aligns with our rules becomes crucial and fascinating. Several tasks, including named entity recognition (NER), relationship extraction, classification, and relevance-based tasks, demand well-structured outputs. It is essential to design decoding methods or impose specific constraints to ensure that the generated text meets the task requirements and falls within the answer scope. Most importantly, controllable content generation is crucial to prevent AI systems from producing harmful content.</li>
-          <li><strong>3. Explainable AI</strong>&mdash; The LLMs' capabilities enable the model to predict answers with explanations by utilizing techniques such as chain-of-thought[4]. I am passionate about exploring approaches for interpreting AI systems, which are important for deploying AI systems for high-stake tasks, such as medical diagnosis and self-driving. </li>
-        </ul>
-        <hr style="height: 5px; background-color: #999; border: none;">
-        <p><strong>My research at Tencent Jarvis lab: </strong> My primary focus in research revolves around enhancing medical NLP tasks that are integral to our AI-powered healthcare applications. These tasks encompass symptom detection, medical diagnosis via EHR, medical word embeddings, medical question answering, and medical generative models. </p>
-        <p><strong>My research at RMIT: </strong> During my time at RMIT, I concentrated on utilizing neural models to analyze user-generated text, with a particular emphasis on tasks such as sentiment analysis, irony detection, and answering product-related questions. Through the process of tackling these complex issues, I gained expertise in adapting deep learning models to address specific problems and leveraging various resources and transfer learning techniques to enhance the models' effectiveness and interoperability.</p>
-        
-        
-
-        <!-- Publication -->
-        <h3 class="push-down-4"><span>Publications</span></h3>
-        <h5><span>2022</span></h5>
-        <ul class="publications">
-          <li>Medical Symptom Detection in Intelligent Pre-Consultation using Bi-directional Hard-Negative Noise Contrastive Estimation. <b>Shiwei Zhang</b>, Jichao Sun, Yu Huang, Xueqi Ding, and Yefeng Zheng. In Proceedings of the 28th ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD), 2022. <a href="/img/Medical_Symptom_Detection.pdf"> paper</a> / <a href="https://github.com/zswvivi/bihardnce">code</a></li><br>
-          <li>Prompt Combines Paraphrase: Teaching Pre-trained Models to Understand Rare Biomedical Words. Haochun Wang, Chi Liu, Nuwa Xi, Sendong Zhao, Meizhi Ju, <b>Shiwei Zhang</b>, Ziheng Zhang, Yefeng Zheng, Bing Qin, and Ting Liu. In Proceedings of the 29th International Conference on Computational Linguistics (COLING), 2022. <a href="https://arxiv.org/pdf/2209.06453"> paper </a></li><br>
-        </ul>
-
-        <h5><span>2021</span></h5>
-        <ul class="publications">
-          <li>Does QA-based Intermediate Training Help Fine-tuning Language Models for Text Classification?. <b>Shiwei Zhang</b>, Xiuzhen Zhang. In Proceedings of the 19th Annual Workshop of the Australasian Language Technology Association (ALTA), 2021. <a href="https://arxiv.org/pdf/2112.15051"> paper </a></li><br>
-        </ul>
-
-        <h5><span>2020</span></h5>
-        <ul class="publications">
-          <li>Less is More: Rejecting Unreliable Reviews for Product Question Answering. <b>Shiwei Zhang</b>, Xiuzhen Zhang, Jey Han Lau, Jeffrey Chan, and Cecile Paris. In Proceedings of the European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases (ECML-PKDD), 2020. <a href="/img/pqa02.pdf">paper</a> / <a href="https://github.com/zswvivi/ecml_pqa">code</a> </li><br>
-          <li>Evaluation of Cross Domain Text Summarization. Scanlon, Liam, <b>Shiwei Zhang</b>, Xiuzhen Zhang, and Mark Sanderson. In Proceedings of the 43rd International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR), 2020. <a href="http://marksanderson.org/publications/my_papers/SIGIR2020_Submission_Liam.pdf"> paper </a></li><br>
-        </ul>
-
-        <h5><span>2019</span></h5>
-        <ul class="publications">
-          <li>Discovering Relevant Reviews for Answering Product-related Queries. <b>Shiwei Zhang</b>, Jey Han Lau, Xiuzhen Zhang, Jeffrey Chan, and Cecile Paris. In Proceedings of the International Conference on Data Mining (ICDM), 2019. <a href="/img/pqa01.pdf">paper</a> / <a href="https://github.com/zswvivi/icdm_pqa">code</a></li><br>
-          <li>Irony Detection via Sentiment-based Transfer Learning. <b>Shiwei Zhang</b>, Xiuzhen Zhang, Jeffrey Chan, and Paolo Rosso. Information Processing & Management, 2019. <b>Best Paper Award</b> <a href="/img/Irony_Detection.pdf">paper</a> </li><br>
-        </ul>
-
-        <h5><span>2017</span></h5>
-        <ul class="publications">
-          <li>Language-independent Twitter Classification using Character-based Convolutional Networks. <b>Shiwei Zhang</b>, Xiuzhen Zhang, and Jeffrey Chan. In Proceedings of the International Conference on Advanced Data Mining and Applications (ADMA), 2017. <a href="https://www.researchgate.net/profile/Shiwei-Zhang-7/publication/320378286_Language-Independent_Twitter_Classification_Using_Character-Based_Convolutional_Networks/links/59f68f8ca6fdcc075ec602bf/Language-Independent-Twitter-Classification-Using-Character-Based-Convolutional-Networks.pdf">paper</a> </li><br>
-          <li>A Word-character Convolutional Neural Network for Language-agnostic Twitter Sentiment Analysis. <b>Shiwei Zhang</b>, Xiuzhen Zhang, and Jeffrey Chan. In Proceedings of the Australasian Document Computing Symposium (ADCS), 2017. <a href="https://www.researchgate.net/profile/Shiwei-Zhang-7/publication/321786948_A_Word-Character_Convolutional_Neural_Network_for_Language-Agnostic_Twitter_Sentiment_Analysis/links/5a4999410f7e9ba868ad86f0/A-Word-Character-Convolutional-Neural-Network-for-Language-Agnostic-Twitter-Sentiment-Analysis.pdf">paper</a> </li><br>
-        </ul>
-       
-        <!-- Dissertation abstract -->
-        <h3 class="push-down-3"><span>Dissertation</span></h3>
-        <p>Title: <a href="/img/Dissertation.pdf">Mining User-generated Texts via Neural Classification</a> </p>
-  
-        <!-- References -->
-        <h3 class="push-down-3"><span>References</span></h3>
-        <p>[1] Kaplan, J., McCandlish, S., Henighan, T., Brown, T.B., Chess, B., Child, R., Gray, S., Radford, A., Wu, J. and Amodei, D., 2020. Scaling laws for neural language models.</p>
-        <p>[2] Ouyang, L., Wu, J., Jiang, X., Almeida, D., Wainwright, C., Mishkin, P., Zhang, C., Agarwal, S., Slama, K., Ray, A. and Schulman, J., 2022. Training language models to follow instructions with human feedback. Advances in Neural Information Processing Systems, 35, pp.27730-27744.</p>
-        <p>[3] Bai, Y., Kadavath, S., Kundu, S., Askell, A., Kernion, J., Jones, A., Chen, A., Goldie, A., Mirhoseini, A., McKinnon, C. and Chen, C., 2022. Constitutional AI: Harmlessness from AI Feedback.</p>
-        <p>[4] Wei, J., Wang, X., Schuurmans, D., Bosma, M., Chi, E., Le, Q. and Zhou, D., 2022. Chain of thought prompting elicits reasoning in large language models.</p>
-
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-brand" href="index.html">
+        <span>Shiwei Zhang</span>
+        <span class="brand-sub" lang="zh-Hans">张世伟</span>
+      </a>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="research.html" aria-current="page">Research</a>
+          <a href="projects.html">Projects</a>
+          <a href="arts.html">Arts</a>
+        </nav>
+        <div class="header-controls">
+          <a class="lang-switch" href="zh/research.html" lang="zh-Hans" hreflang="zh-Hans" aria-label="Switch to Simplified Chinese">中文</a>
+          <button
+            id="theme-toggle"
+            class="theme-toggle"
+            type="button"
+            aria-label="Switch to dark mode"
+            data-label-light="Switch to light mode"
+            data-label-dark="Switch to dark mode"
+          >
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+            </svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+            </svg>
+          </button>
+        </div>
       </div>
     </div>
+  </header>
 
-  </div>
+  <main id="main-content">
+    <div class="container">
 
-  <!-- Back-to-top button -->
-  <a role="button" id="topper" data-toggle="tooltip" data-placement="top" title="Top" class="btn scroll-link" href="#top"><i class="fa fa-fw fa-2x fa-caret-up" aria-hidden="true"></i></a>
+      <header class="page-header">
+        <h1>Research</h1>
+        <p class="page-intro">
+          My academic work focused on making language models reliable, steerable, and interpretable—from neural classification of user-generated text during my Ph.D. at RMIT to applied medical NLP at Tencent Jarvis Lab.
+        </p>
+      </header>
 
-  <!-- footer include -->
-  <div w3-include-html="footer.html"></div>
+      <!-- Publications -->
+      <section class="section" id="publications" aria-labelledby="heading-publications">
+        <div class="section-head">
+          <div class="section-label">
+            <span class="section-index" aria-hidden="true">01</span>
+            <h2 id="heading-publications">Publications</h2>
+          </div>
+          <a class="section-more" href="https://scholar.google.com/citations?user=-RqIengAAAAJ&amp;hl=en" rel="noopener">Google Scholar &nearr;</a>
+        </div>
 
-  <!-- jQuery -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+        <div class="pub-year-group">
+          <div class="pub-year">2022</div>
+          <ul class="pub-list">
+            <li class="pub-item">
+              <p class="pub-title">Medical Symptom Detection in Intelligent Pre-Consultation using Bi-directional Hard-Negative Noise Contrastive Estimation.</p>
+              <p class="pub-authors"><strong>Shiwei Zhang</strong>, Jichao Sun, Yu Huang, Xueqi Ding, and Yefeng Zheng.</p>
+              <p class="pub-venue">In Proceedings of the 28th ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD), 2022.</p>
+              <div class="pub-meta-row">
+                <span class="pub-links">
+                  <a href="img/Medical_Symptom_Detection.pdf">Paper</a>
+                  <a href="https://github.com/zswvivi/bihardnce" rel="noopener">Code</a>
+                </span>
+              </div>
+            </li>
+            <li class="pub-item">
+              <p class="pub-title">Prompt Combines Paraphrase: Teaching Pre-trained Models to Understand Rare Biomedical Words.</p>
+              <p class="pub-authors">Haochun Wang, Chi Liu, Nuwa Xi, Sendong Zhao, Meizhi Ju, <strong>Shiwei Zhang</strong>, Ziheng Zhang, Yefeng Zheng, Bing Qin, and Ting Liu.</p>
+              <p class="pub-venue">In Proceedings of the 29th International Conference on Computational Linguistics (COLING), 2022.</p>
+              <div class="pub-meta-row">
+                <span class="pub-links">
+                  <a href="https://arxiv.org/pdf/2209.06453" rel="noopener">Paper</a>
+                </span>
+              </div>
+            </li>
+          </ul>
+        </div>
 
-  <!-- Bootstrap JS Library -->
-  <script src="https://stackpath.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js" integrity="sha384-aJ21OjlMXNL5UyIl/XNwTMqvzeRMZH2w8c5cRVpzpU8Y5bApTppSuUkhZXN0VxHd" crossorigin="anonymous"></script>
+        <div class="pub-year-group">
+          <div class="pub-year">2021</div>
+          <ul class="pub-list">
+            <li class="pub-item">
+              <p class="pub-title">Does QA-based Intermediate Training Help Fine-tuning Language Models for Text Classification?.</p>
+              <p class="pub-authors"><strong>Shiwei Zhang</strong>, Xiuzhen Zhang.</p>
+              <p class="pub-venue">In Proceedings of the 19th Annual Workshop of the Australasian Language Technology Association (ALTA), 2021.</p>
+              <div class="pub-meta-row">
+                <span class="pub-links">
+                  <a href="https://arxiv.org/pdf/2112.15051" rel="noopener">Paper</a>
+                </span>
+              </div>
+            </li>
+          </ul>
+        </div>
 
-  <!-- html file include script | used for navbar and footer -->
-  <script src="js/w3data.js"></script>
-  <script>
-    w3IncludeHTML()
-  </script>
+        <div class="pub-year-group">
+          <div class="pub-year">2020</div>
+          <ul class="pub-list">
+            <li class="pub-item">
+              <p class="pub-title">Less is More: Rejecting Unreliable Reviews for Product Question Answering.</p>
+              <p class="pub-authors"><strong>Shiwei Zhang</strong>, Xiuzhen Zhang, Jey Han Lau, Jeffrey Chan, and Cecile Paris.</p>
+              <p class="pub-venue">In Proceedings of the European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases (ECML-PKDD), 2020.</p>
+              <div class="pub-meta-row">
+                <span class="pub-links">
+                  <a href="img/pqa02.pdf">Paper</a>
+                  <a href="https://github.com/zswvivi/ecml_pqa" rel="noopener">Code</a>
+                </span>
+              </div>
+            </li>
+            <li class="pub-item">
+              <p class="pub-title">Evaluation of Cross Domain Text Summarization.</p>
+              <p class="pub-authors">Scanlon, Liam, <strong>Shiwei Zhang</strong>, Xiuzhen Zhang, and Mark Sanderson.</p>
+              <p class="pub-venue">In Proceedings of the 43rd International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR), 2020.</p>
+              <div class="pub-meta-row">
+                <span class="pub-links">
+                  <a href="http://marksanderson.org/publications/my_papers/SIGIR2020_Submission_Liam.pdf" rel="noopener">Paper</a>
+                </span>
+              </div>
+            </li>
+          </ul>
+        </div>
 
-  <!-- Local scripts -->
-  <script src="js/main.js"></script>
+        <div class="pub-year-group">
+          <div class="pub-year">2019</div>
+          <ul class="pub-list">
+            <li class="pub-item">
+              <p class="pub-title">Discovering Relevant Reviews for Answering Product-related Queries.</p>
+              <p class="pub-authors"><strong>Shiwei Zhang</strong>, Jey Han Lau, Xiuzhen Zhang, Jeffrey Chan, and Cecile Paris.</p>
+              <p class="pub-venue">In Proceedings of the International Conference on Data Mining (ICDM), 2019.</p>
+              <div class="pub-meta-row">
+                <span class="pub-links">
+                  <a href="img/pqa01.pdf">Paper</a>
+                  <a href="https://github.com/zswvivi/icdm_pqa" rel="noopener">Code</a>
+                </span>
+              </div>
+            </li>
+            <li class="pub-item">
+              <p class="pub-title">Irony Detection via Sentiment-based Transfer Learning.</p>
+              <p class="pub-authors"><strong>Shiwei Zhang</strong>, Xiuzhen Zhang, Jeffrey Chan, and Paolo Rosso.</p>
+              <p class="pub-venue">Information Processing &amp; Management, 2019.</p>
+              <div class="pub-meta-row">
+                <span class="honor-tag">Best Paper Award</span>
+                <span class="pub-links">
+                  <a href="img/Irony_Detection.pdf">Paper</a>
+                  <a href="img/ipm_certificate.pdf">Certificate</a>
+                </span>
+              </div>
+            </li>
+          </ul>
+        </div>
 
-  <script>
-    $(document).ready(function() {
+        <div class="pub-year-group">
+          <div class="pub-year">2017</div>
+          <ul class="pub-list">
+            <li class="pub-item">
+              <p class="pub-title">Language-independent Twitter Classification using Character-based Convolutional Networks.</p>
+              <p class="pub-authors"><strong>Shiwei Zhang</strong>, Xiuzhen Zhang, and Jeffrey Chan.</p>
+              <p class="pub-venue">In Proceedings of the International Conference on Advanced Data Mining and Applications (ADMA), 2017.</p>
+              <div class="pub-meta-row">
+                <span class="pub-links">
+                  <a href="https://www.researchgate.net/profile/Shiwei-Zhang-7/publication/320378286_Language-Independent_Twitter_Classification_Using_Character-Based_Convolutional_Networks/links/59f68f8ca6fdcc075ec602bf/Language-Independent-Twitter-Classification-Using-Character-Based-Convolutional-Networks.pdf" rel="noopener">Paper</a>
+                </span>
+              </div>
+            </li>
+            <li class="pub-item">
+              <p class="pub-title">A Word-character Convolutional Neural Network for Language-agnostic Twitter Sentiment Analysis.</p>
+              <p class="pub-authors"><strong>Shiwei Zhang</strong>, Xiuzhen Zhang, and Jeffrey Chan.</p>
+              <p class="pub-venue">In Proceedings of the Australasian Document Computing Symposium (ADCS), 2017.</p>
+              <div class="pub-meta-row">
+                <span class="pub-links">
+                  <a href="https://www.researchgate.net/profile/Shiwei-Zhang-7/publication/321786948_A_Word-Character_Convolutional_Neural_Network_for_Language-Agnostic_Twitter_Sentiment_Analysis/links/5a4999410f7e9ba868ad86f0/A-Word-Character-Convolutional-Neural-Network-for-Language-Agnostic-Twitter-Sentiment-Analysis.pdf" rel="noopener">Paper</a>
+                </span>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
 
-      $("#navbar-include").load("navbar.html", function() {
+      <!-- Dissertation & Talk -->
+      <section class="section" id="dissertation" aria-labelledby="heading-dissertation">
+        <div class="section-head">
+          <div class="section-label">
+            <span class="section-index" aria-hidden="true">02</span>
+            <h2 id="heading-dissertation">Dissertation &amp; Invited Talk</h2>
+          </div>
+        </div>
 
-        $("#home").removeClass("active");
-        $("#research").addClass("active");
+        <ol class="ledger">
+          <li class="ledger-item">
+            <div class="ledger-date">Ph.D. Thesis, 2021</div>
+            <div>
+              <h3 class="ledger-role"><a href="img/Dissertation.pdf">Mining User-generated Texts via Neural Classification</a></h3>
+              <p class="ledger-org">RMIT University, Melbourne, Australia</p>
+              <p class="ledger-detail">Supervisory team: Professor Xiuzhen (Jenny) Zhang, Dr. Jey Han Lau, Associate Professor Jeffrey Chan, and Dr. Cecile Paris.</p>
+            </div>
+          </li>
+          <li class="ledger-item">
+            <div class="ledger-date">DCMI 2023</div>
+            <div>
+              <h3 class="ledger-role"><a href="img/Utilising%20a%20Large%20Language%20Model%20to%20Annotate%20Subject%20Metadata.pdf">Utilising a Large Language Model to Annotate Subject Metadata</a></h3>
+              <p class="ledger-org">Invited talk, Dublin Core Metadata Initiative (RMIT University &amp; ARDC)</p>
+            </div>
+          </li>
+        </ol>
+      </section>
 
-      });
-    });
-  </script>
+      <!-- Research Interests -->
+      <section class="section" id="interests" aria-labelledby="heading-interests">
+        <div class="section-head">
+          <div class="section-label">
+            <span class="section-index" aria-hidden="true">03</span>
+            <h2 id="heading-interests">Research Themes</h2>
+          </div>
+        </div>
 
+        <div class="prose-block">
+          <p>
+            As foundation models scale [1] and become the standard building block across domains, making them trustworthy, controllable, and verifiable remains central to practical deployment. My research interests span three areas:
+          </p>
+        </div>
+
+        <ul class="theme-list">
+          <li class="theme-item">
+            <div class="theme-name">1. Multi-task fine-tuning</div>
+            <div>
+              <p>
+                Post-training methods such as RLHF [2] and RLAIF [3] align models with human intent. I am interested in fine-tuning language models across interconnected domain tasks—such as medical NLP—so in-domain knowledge transfers across tasks and improves factual reliability.
+              </p>
+            </div>
+          </li>
+          <li class="theme-item">
+            <div class="theme-name">2. Steerable text generation</div>
+            <div>
+              <p>
+                Structured tasks such as named entity recognition, relation extraction, classification, and retrieval require outputs that adhere strictly to schema and evidence constraints. Designing decoding constraints and verification rules helps keep generation both structured and safe.
+              </p>
+            </div>
+          </li>
+          <li class="theme-item">
+            <div class="theme-name">3. Explainable AI</div>
+            <div>
+              <p>
+                Techniques such as chain-of-thought prompting [4] let models surface intermediate reasoning alongside answers. Interpreting and auditing model outputs is especially important for high-stakes settings such as clinical decision support and research synthesis.
+              </p>
+            </div>
+          </li>
+        </ul>
+
+        <div class="ledger" style="margin-top: 2rem;">
+          <div class="ledger-item">
+            <div class="ledger-date">Tencent Jarvis Lab</div>
+            <div class="prose-block">
+              <p>
+                At Tencent Jarvis Lab (2021–2023), my research focused on medical NLP tasks supporting AI-powered healthcare applications: symptom detection, medical diagnosis via electronic health records (EHR), biomedical word representations, medical question answering, and multi-task medical generative models.
+              </p>
+            </div>
+          </div>
+          <div class="ledger-item">
+            <div class="ledger-date">RMIT University</div>
+            <div class="prose-block">
+              <p>
+                During my Ph.D. and research roles at RMIT (2016–2021, 2023), I studied neural models for user-generated text—including sentiment analysis, irony detection, product question answering, and LLM-based metadata annotation for Research Data Australia.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- References -->
+      <section class="section" id="references" aria-labelledby="heading-references">
+        <div class="section-head">
+          <div class="section-label">
+            <span class="section-index" aria-hidden="true">04</span>
+            <h2 id="heading-references">References</h2>
+          </div>
+        </div>
+
+        <ol class="references-list">
+          <li>[1] Kaplan, J., McCandlish, S., Henighan, T., Brown, T.B., Chess, B., Child, R., Gray, S., Radford, A., Wu, J. and Amodei, D., 2020. Scaling laws for neural language models.</li>
+          <li>[2] Ouyang, L., Wu, J., Jiang, X., Almeida, D., Wainwright, C., Mishkin, P., Zhang, C., Agarwal, S., Slama, K., Ray, A. and Schulman, J., 2022. Training language models to follow instructions with human feedback. Advances in Neural Information Processing Systems, 35, pp.27730–27744.</li>
+          <li>[3] Bai, Y., Kadavath, S., Kundu, S., Askell, A., Kernion, J., Jones, A., Chen, A., Goldie, A., Mirhoseini, A., McKinnon, C. and Chen, C., 2022. Constitutional AI: Harmlessness from AI Feedback.</li>
+          <li>[4] Wei, J., Wang, X., Schuurmans, D., Bosma, M., Chi, E., Le, Q. and Zhou, D., 2022. Chain of thought prompting elicits reasoning in large language models.</li>
+        </ol>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Shiwei Zhang</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="arts.html">Arts</a>
+        <a href="mailto:dr.shiwei.zhang@gmail.com">Email</a>
+        <a href="zh/research.html" lang="zh-Hans">简体中文</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/site.js" defer></script>
 </body>
-
 </html>

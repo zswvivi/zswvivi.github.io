@@ -1,216 +1,447 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <!-- Metadata for the Webpage -->
   <meta charset="utf-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Shiwei Zhang, Ph.D.</title>
+  <title>Shiwei Zhang, Ph.D. — AI Researcher &amp; Independent Builder</title>
+  <meta name="description" content="Personal website of Shiwei Zhang (张世伟), Ph.D. in Computer Science from RMIT University. Founder and builder of JadeSignal and Yusinan; previously AIGC at LightMagic and medical NLP at Tencent Jarvis Lab.">
+  <link rel="canonical" href="https://zswvivi.github.io/">
+  <link rel="alternate" hreflang="en" href="https://zswvivi.github.io/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://zswvivi.github.io/zh/">
 
-  <!-- Favicons -- We recommend this site for generating favicons: https://www.favicon-generator.org/ -->
-  <link rel="apple-touch-icon" sizes="57x57" href="favicons/apple-icon-57x57.png">
-  <link rel="apple-touch-icon" sizes="60x60" href="favicons/apple-icon-60x60.png">
-  <link rel="apple-touch-icon" sizes="72x72" href="favicons/apple-icon-72x72.png">
-  <link rel="apple-touch-icon" sizes="76x76" href="favicons/apple-icon-76x76.png">
-  <link rel="apple-touch-icon" sizes="114x114" href="favicons/apple-icon-114x114.png">
-  <link rel="apple-touch-icon" sizes="120x120" href="favicons/apple-icon-120x120.png">
-  <link rel="apple-touch-icon" sizes="144x144" href="favicons/apple-icon-144x144.png">
-  <link rel="apple-touch-icon" sizes="152x152" href="favicons/apple-icon-152x152.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="favicons/apple-icon-180x180.png">
-  <link rel="icon" type="image/png" sizes="192x192" href="favicons/android-icon-192x192.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Shiwei Zhang, Ph.D. — AI Researcher &amp; Independent Builder">
+  <meta property="og:description" content="Computer Science Ph.D. (RMIT), AI researcher and independent builder. Founder of JadeSignal and Yusinan; previously LightMagic (AIGC), RMIT &amp; ARDC, and Tencent Jarvis Lab.">
+  <meta property="og:url" content="https://zswvivi.github.io/">
+  <meta property="og:image" content="https://zswvivi.github.io/img/web/og-card.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Shiwei Zhang, Ph.D. — AI Researcher &amp; Independent Builder">
+  <meta name="twitter:description" content="Founder and builder of JadeSignal and Yusinan. Ph.D. in Computer Science (RMIT); NLP and AIGC.">
+  <meta name="twitter:image" content="https://zswvivi.github.io/img/web/og-card.png">
+
+  <link rel="icon" type="image/svg+xml" href="favicons/favicon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="favicons/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="96x96" href="favicons/favicon-96x96.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="favicons/favicon-16x16.png">
-  <meta name="msapplication-TileColor" content="#ffffff">
-  <meta name="msapplication-TileImage" content="/ms-icon-144x144.png">
-  <meta name="theme-color" content="#ffffff">
+  <link rel="apple-touch-icon" sizes="180x180" href="favicons/apple-icon-180x180.png">
+  <meta name="theme-color" content="#F9F8F4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141412" media="(prefers-color-scheme: dark)">
 
-  <!-- Bootstrap CSS files-->
-  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css" integrity="sha384-HSMxcRTRxnN+Bdg0JdbxYKrThecOKuH5zCYotlSAcp1+c8xmyTe9GYg1l9a69psu" crossorigin="anonymous">
-
-  <!-- jQuery UI CSS (optional) -->
-  <link rel="stylesheet" href="https://ajax.googleapis.com/ajax/libs/jqueryui/1.12.1/themes/smoothness/jquery-ui.css">
-
-  <!-- Google web fonts -->
-  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,400i,600,700" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css?family=Montserrat:400,400i,500,500i,600" rel="stylesheet">
-
-  <!-- Font Awesome Web Icons -->
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css" integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-
-  <!-- Academicons Courtesy of https://jpswalsh.github.io/academicons/ -->
-  <link rel="stylesheet" href="https://cdn.rawgit.com/jpswalsh/academicons/master/css/academicons.min.css">
-
-  <!-- Local styles -->
-  <link rel="stylesheet" href="css/main.css">
-
+  <script>(function(){try{var t=localStorage.getItem("site-theme");if(t==="light"||t==="dark"){document.documentElement.setAttribute("data-theme",t);}}catch(e){}})();</script>
+  <link rel="stylesheet" href="css/site.css">
 </head>
-
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <!-- navbar include -->
-  <div id="navbar-include"></div>
-
-  <div class="spacer-div-3 hidden-xs hidden-xs"></div>
-
-  <!-- Main content    -->
-  <div id="main-container" class="container">
-
-
-    <div class="row">
-      <div class="col-sm-4">
-        <img class="center-block img img-responsive" src="img/my.jpg" alt="Image of Shiwei">
-
-        <p id="title">NLP Researcher<br>
-          <span id="program">Computer Science</span>
-        </p>
-
-        <table class="table" id="contact-table">
-          <tbody>
-            <tr>
-              <td><i class="fas fa-at"></i></td>
-              <td><a href="mailto:dr.shiwei.zhang@gmail.com">dr.shiwei.zhang@gmail.com</a></td>
-            </tr>
-            <tr>
-              <td><i class="fa fa-linkedin-square"></i></td>
-              <td><a href="https://linkedin.com/in/zhangshiwei">LinkedIn</a></td>
-            </tr>
-            <tr>
-              <td><i class="fa fa-google"></i></td>
-              <td><a href="https://scholar.google.com/citations?user=-RqIengAAAAJ&hl=en">Google Scholar</a></td>
-            </tr>
-            <tr>
-              <td><i class="fa fa-github-square"></i></td>
-              <td><a href="https://github.com/zswvivi">GitHub</a></td>
-            </tr>
-             <tr>
-              <td><i class="fas fa-laugh"></i></td>
-              <td><a href="/img/CV.pdf">My CV</a></td>
-            </tr>
-          </tbody>
-        </table>
-
-      </div>
-
-      <div class="col-sm-8">
-
-        <p align="justify"> Hello, welcome to my academic website! My name is Shiwei Zhang (张世伟), but you can call me Shiwei (pronounced as "shin way"). I am a highly skilled and experienced natural language processing (NLP) researcher/engineer who earned a Ph.D. degree from RMIT University in Melbourne, Australia. Previously, I worked at Tencent Jarvis Lab as an applied medical NLP researcher for around two years and currently hold the position of research associate at RMIT University.</p>
-
-<p align="justify"> As the impact of AI on various aspects of our world continues to grow, more people are becoming aware of the rapid progress being made and are concerned about AI safety. The applications of large language models (LLMs) are increasing, including those with both good and bad purposes. The impact of AI might be comparable to the industrial and scientific revolutions. Even if it has negative impacts, AI progress is expected to continue.</p>
-
-<p align="justify"> As an NLP researcher, I am interested in developing methods for training AI systems to robustly behave well and developing decoding, post-processing, as well as prompt-based methods for steerable text generation.  In the popular TV series "Westworld", Dolores Abernathy is an AI host created by the "Westworld" corporation to provide guests with a realistic and consequence-free experience. One of her notable lines from the show is "Some people choose to see the ugliness in this world. I choose to see the beauty." While the advancement of AI technology may have negative impacts on society, I firmly believe that most AI researchers are working towards developing systems that are safe, reliable, helpful, and non-harmful. I aspire to contribute to this goal by developing AI technologies that can improve people's lives. </p>
-        <h3 class="push-down-3"><span>Education</span></h3>
-
-        <ul id="education">
-          <li>
-            <strong>Ph.D. in Computer Science (June 2016 – March 2021)</strong><br>
-            <span class="university"><em>RMIT University, Melbourne, Australia</em></span><br>
-            <span> Supervisory Team: Professor Xiuzhen (Jenny) Zhang, Dr. Jey Han Lau, Associate Professor Jeffrey Chan, Dr. Cecile Paris </span><br>
-            <span> Dissertation: Mining User-Generated Texts via Neural Classification </span>
-          </li>
-          <li>
-            <strong>Master in Computer Science (August 2009 – March 2012)</strong><br>
-            <span class="university"><em>The University of Melbourne, Melbourne, Australia</em></span>
-          </li>
-          <li>
-            <strong>Bachelor in Computer Science (September 2003 – June 2007)</strong><br>
-            <span class="university"><em>Hunan University, Changsha, China</em></span>
-          </li>
-        </ul>
-
-        <h3 class="push-down-3"><span>Work</span></h3>
-
-        <ul id="education">
-          <li>
-            <strong>Research Associate (March 2023 – September 2023)</strong><br>
-            <span class="company"><em>RMIT University & The Australian Research Data Commons (ARDC), Melbourne, Australia</em></span><br>
-            <span>- Analyse the search records and feedback gathered from Research Data Australia (RDA) users to acquire a better understanding of their objectives and assess the quality of RDA’s search services.</span><br>
-            <span>- Construct prompts and utilize LLMs to classify RDA user search queries based on ANZSRC schema, and examine the information requirements of RDA users.</span><br>
-            <span>- Provide guidance to a doctoral student on the use of prompt-based techniques with LLMs for product-related QA.</span><br>
-            <span>- Invited talk at DCMI 2023 <a href="/img/Utilising a Large Language Model to Annotate Subject Metadata.pdf">PPT</a></span>
-          </li>
-
-          <li>
-            <strong>Applied Medical NLP Researcher (June 2021 – January 2023)</strong><br>
-            <span class="company"><em>Tencent Jarvis Lab, Shenzhen, China</em></span><br>
-            <span>- Research and develop medical multi-task generative models and methods for controllable text generation. <a href="https://huggingface.co/spaces/zswvivi/ChineseMedicalT5">Demo</a> </span><br>
-            <span>- Develop and deploy innovative NLP models for our AI-powered medical applications, with a top conference paper published.</span><br>
-            <span>- Mentor Master's and Ph.D. students on developing deep learning models for healthcare-related problems, with one top conference paper published.</span>
-          </li>
-          <li>
-            <strong>Research Assistant (November 2020 – March 2021)</strong><br>
-            <span class="company"><em>RMIT University, Melbourne, Australia</em></span><br>
-            <span>- Conduct experiments to investigate whether using question-answering tasks as intermediate training tasks can benefit text classification.</span><br>
-            <span>- Examine the outcomes of the experiments, outline the discoveries, and compose a scholarly article.<span>
-          </li>
-          <li>
-            <strong>Data Analyst (August 2016 – June 2017)</strong><br>
-            <span class="company"><em>Telstra Health, Melbourne, Australia</em></span><br>
-            <span>- Write SQL scripts to perform data cleaning, database management, and data analysis.</span>
-          </li>
-        </ul>
-
-        <h3 class="push-down-3"><span>Awards</span></h3>
-        <ul id="education">
-        <li>🏆 <a href="/img/melbourne_datathon.jpeg">1st place in Melbourne Datathon</a>  </li>
-        <li>🏆 <a href="/img/ipm_certificate.pdf">IP&M Best Paper Award</a> </li>
-        </ul>
-
-        <h3 class="push-down-3"><span> Scholarships </span></h3>
-        <ul id="education">
-        <li> RMIT Research Stipend Scholarship </li>
-        <li> CSIRO Data61 Top-up Scholarship  </a> </li>
-        </ul>
-
-        <h3 class="push-down-3"><span>Skills</span></h3>
-        <ul id="education">
-        <li>NLP: Text Generation, Text Matching, Text Classification</li>
-        <li>Deep Learning: Hugging Face, PyTorch, TensorFlow</li>
-        <li>Software Development:  GitHub, Docker, Linux, Python, <a href="/img/eCertificate_Java.pdf">Oracle Certified Java Developer</a>, <a href="/img/eCertificate_SQL.pdf">Oracle Certified SQL Expert</a></li>
-        <li>Data Analysis: R, Matplotlib;</li>
-        </ul>
-
-        
-      
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-brand" href="index.html">
+        <span>Shiwei Zhang</span>
+        <span class="brand-sub" lang="zh-Hans">张世伟</span>
+      </a>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Primary">
+          <a href="index.html" aria-current="page">Home</a>
+          <a href="research.html">Research</a>
+          <a href="projects.html">Projects</a>
+          <a href="arts.html">Arts</a>
+        </nav>
+        <div class="header-controls">
+          <a class="lang-switch" href="zh/index.html" lang="zh-Hans" hreflang="zh-Hans" aria-label="Switch to Simplified Chinese">中文</a>
+          <button
+            id="theme-toggle"
+            class="theme-toggle"
+            type="button"
+            aria-label="Switch to dark mode"
+            data-label-light="Switch to light mode"
+            data-label-dark="Switch to dark mode"
+          >
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+            </svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+            </svg>
+          </button>
+        </div>
       </div>
     </div>
+  </header>
 
-  </div>
+  <main id="main-content">
+    <div class="container">
 
-  <!-- Back-to-top button -->
-  <a role="button" id="topper" data-toggle="tooltip" data-placement="top" title="Top" class="btn scroll-link" href="#top"><i class="fa fa-fw fa-2x fa-caret-up" aria-hidden="true"></i></a>
+      <!-- Hero -->
+      <section class="hero" aria-label="Introduction">
+        <div class="hero-copy">
+          <p class="hero-kicker">Ph.D. in Computer Science · AI Researcher &amp; Independent Builder</p>
+          <div class="hero-title">
+            <h1>Shiwei Zhang</h1>
+            <span class="hero-alt-name" lang="zh-Hans">张世伟</span>
+          </div>
+          <p class="hero-lead">
+            I moved from academic NLP research to building AI products independently. Today I am the founder and builder of <a href="https://jadesignal.ai" rel="noopener">JadeSignal</a> and <a href="https://yusinan.com" rel="noopener">Yusinan</a>.
+          </p>
+          <div class="hero-bio">
+            <p>
+              I earned my Ph.D. in Computer Science from RMIT University in Melbourne, working on neural classification and user-generated text. Since August 2025, I have focused on JadeSignal, an AI-assisted industry and macro research site for general readers that pairs multi-model drafting with independent verification and explicit source attribution.
+            </p>
+            <p>
+              Before working independently, I was an AIGC algorithm engineer at LightMagic Technology in Shenzhen—building story-to-storyboard agents and ComfyUI image-editing pipelines—and earlier worked as a research associate at RMIT &amp; ARDC and an applied medical NLP researcher at Tencent Jarvis Lab.
+            </p>
+          </div>
 
+          <div class="contact-links" aria-label="Contact links">
+            <a href="mailto:dr.shiwei.zhang@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+              <span>dr.shiwei.zhang@gmail.com</span>
+            </a>
+            <a href="https://linkedin.com/in/zhangshiwei" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              <span>LinkedIn</span>
+            </a>
+            <a href="https://scholar.google.com/citations?user=-RqIengAAAAJ&amp;hl=en" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              <span>Google Scholar</span>
+            </a>
+            <a href="https://github.com/zswvivi" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+              <span>GitHub</span>
+            </a>
+          </div>
+        </div>
 
-  <!-- footer include -->
-  <div w3-include-html="footer.html"></div>
+        <figure class="portrait-figure">
+          <div class="portrait-frame">
+            <picture>
+              <source srcset="img/web/portrait.webp" type="image/webp">
+              <img src="img/web/portrait.jpg" alt="Portrait of Shiwei Zhang on a snow-covered mountain ridge at sunrise" width="720" height="878" fetchpriority="high">
+            </picture>
+          </div>
+        </figure>
+      </section>
 
-  <!-- jQuery -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+      <!-- 01 Current Work -->
+      <section class="section" id="current-work" aria-labelledby="heading-current">
+        <div class="section-head">
+          <div class="section-label">
+            <span class="section-index" aria-hidden="true">01</span>
+            <h2 id="heading-current">Current Work</h2>
+          </div>
+          <a class="section-more" href="projects.html">All projects &rarr;</a>
+        </div>
 
-  <!-- Bootstrap JS Library -->
-  <script src="https://stackpath.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js" integrity="sha384-aJ21OjlMXNL5UyIl/XNwTMqvzeRMZH2w8c5cRVpzpU8Y5bApTppSuUkhZXN0VxHd" crossorigin="anonymous"></script>
+        <div class="spotlight">
+          <div class="spotlight-copy">
+            <p class="spotlight-meta">Founder &amp; builder · 2025.08 – Present</p>
+            <h3 class="spotlight-title"><a href="https://jadesignal.ai" rel="noopener">JadeSignal</a></h3>
+            <p class="spotlight-desc">
+              An AI-assisted industry and macro research site for general readers covering 10 industries and macroeconomics across three layers: news signals, research briefs, and deep research. Multiple large language models handle drafting and independent verification, emphasizing primary sources and explicit caveats. Readers can also query published materials through "Xiaonan".
+            </p>
+            <div class="fact-grid" aria-label="Public site coverage as of December 23, 2026">
+              <div>
+                <span class="fact-value">118</span>
+                <span class="fact-label">Research questions</span>
+              </div>
+              <div>
+                <span class="fact-value">470+</span>
+                <span class="fact-label">Research briefs</span>
+              </div>
+              <div>
+                <span class="fact-value">200+</span>
+                <span class="fact-label">Company pages</span>
+              </div>
+            </div>
+            <p class="spotlight-note">
+              Public figures as of Dec 23, 2026. For informational purposes only; does not constitute investment advice.
+            </p>
+            <div class="spotlight-actions">
+              <a href="https://jadesignal.ai" rel="noopener">Visit jadesignal.ai &nearr;</a>
+              <a href="projects.html#jadesignal">Project details &rarr;</a>
+            </div>
+          </div>
 
-  <!-- html file include script | used for navbar and footer -->
-  <script src="js/w3data.js"></script>
-  <script>
-    w3IncludeHTML()
-  </script>
+          <figure class="screenshot-frame">
+            <a href="https://jadesignal.ai" rel="noopener" aria-label="Open JadeSignal website">
+              <picture>
+                <source srcset="img/web/jadesignal-home.webp" type="image/webp">
+                <img src="img/web/jadesignal-home.jpg" alt="Homepage of JadeSignal showing research briefs, featured deep research, and sector navigation" width="1440" height="900" loading="lazy">
+              </picture>
+            </a>
+            <figcaption class="screenshot-caption">jadesignal.ai — live homepage snapshot (Dec 2026)</figcaption>
+          </figure>
+        </div>
 
-  <!-- Local scripts -->
-  <script src="js/main.js"></script>
+        <div class="secondary-work">
+          <div class="secondary-work-label">Also building</div>
+          <div class="secondary-work-body">
+            <h3><a href="https://yusinan.com" rel="noopener">Yusinan (<span lang="zh-Hans">御司南</span>)</a></h3>
+            <span>— an AI-assisted industry information site created for readers in mainland China.</span>
+          </div>
+        </div>
+      </section>
 
-  <script>
-    $(document).ready(function() {
+      <!-- 02 Experience -->
+      <section class="section" id="experience" aria-labelledby="heading-experience">
+        <div class="section-head">
+          <div class="section-label">
+            <span class="section-index" aria-hidden="true">02</span>
+            <h2 id="heading-experience">Experience</h2>
+          </div>
+        </div>
 
-      $("#navbar-include").load("navbar.html", function() {
-        console.log("Navbar loaded.");
-      });
+        <ol class="ledger">
+          <li class="ledger-item">
+            <div class="ledger-date">2025.08 – Present</div>
+            <div>
+              <h3 class="ledger-role">Founder &amp; builder</h3>
+              <p class="ledger-org"><a href="https://jadesignal.ai" rel="noopener">JadeSignal</a> &amp; <a href="https://yusinan.com" rel="noopener">Yusinan</a></p>
+              <ul class="ledger-bullets">
+                <li>Founded and built JadeSignal, an AI-assisted industry and macro research site for general readers spanning 10 industries and macroeconomics across news signals, research briefs, and deep research.</li>
+                <li>Designed multi-LLM drafting and independent review workflows centered on source verification and clear caveats, along with "Xiaonan" Q&amp;A over published materials; also created Yusinan for mainland China readers.</li>
+              </ul>
+            </div>
+          </li>
 
-    });
-  </script>
+          <li class="ledger-item">
+            <div class="ledger-date">2023.11 – 2025.08</div>
+            <div>
+              <h3 class="ledger-role">AIGC Algorithm Engineer</h3>
+              <p class="ledger-org">LightMagic Technology (<span lang="zh-Hans">光魔科技</span>), Shenzhen</p>
+              <ul class="ledger-bullets">
+                <li>Built an agent system that automatically decomposed long-form stories into shot-by-shot storyboards and generation prompts.</li>
+                <li>Refactored and parallelized the generation pipeline, reducing processing time from 20 minutes to an average of roughly 30 seconds.</li>
+                <li>Reduced model costs by more than 75% through multi-model collaboration and routing.</li>
+                <li>Productionized image-editing algorithms in ComfyUI and deployed services on AWS and Volcengine, contributing to BaiRiMeng (<span lang="zh-Hans">白日梦</span>) and its international edition MagicLight.</li>
+              </ul>
+            </div>
+          </li>
 
+          <li class="ledger-item">
+            <div class="ledger-date">2023.03 – 2023.09</div>
+            <div>
+              <h3 class="ledger-role">Research Associate</h3>
+              <p class="ledger-org">RMIT University &amp; Australian Research Data Commons (ARDC), Melbourne</p>
+              <ul class="ledger-bullets">
+                <li>Analyzed search logs and user feedback from Research Data Australia (RDA) to understand user objectives and evaluate search service quality.</li>
+                <li>Constructed prompts and applied LLMs to classify RDA search queries against the ANZSRC schema and analyze researcher information needs.</li>
+                <li>Guided a doctoral student on prompt-based LLM methods for product question answering, and delivered an invited talk at DCMI 2023 (<a href="img/Utilising%20a%20Large%20Language%20Model%20to%20Annotate%20Subject%20Metadata.pdf">slides PDF</a>).</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="ledger-item">
+            <div class="ledger-date">2021.06 – 2023.01</div>
+            <div>
+              <h3 class="ledger-role">Applied Medical NLP Researcher</h3>
+              <p class="ledger-org">Tencent Jarvis Lab, Shenzhen</p>
+              <ul class="ledger-bullets">
+                <li>Researched and developed medical multi-task generative models and controllable text generation methods (<a href="https://huggingface.co/spaces/zswvivi/ChineseMedicalT5" rel="noopener">ChineseMedicalT5 demo</a>).</li>
+                <li>Developed and deployed NLP models for AI-powered medical applications, publishing the work at KDD 2022.</li>
+                <li>Mentored Master's and Ph.D. students on deep learning models for healthcare problems, resulting in a COLING 2022 publication.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="ledger-item">
+            <div class="ledger-date">2020.11 – 2021.03</div>
+            <div>
+              <h3 class="ledger-role">Research Assistant</h3>
+              <p class="ledger-org">RMIT University, Melbourne</p>
+              <ul class="ledger-bullets">
+                <li>Ran experiments investigating whether question-answering tasks as intermediate training benefit text classification, analyzed the findings, and co-authored the resulting paper (ALTA 2021).</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="ledger-item">
+            <div class="ledger-date">2016.08 – 2017.06</div>
+            <div>
+              <h3 class="ledger-role">Data Analyst</h3>
+              <p class="ledger-org">Telstra Health, Melbourne</p>
+              <ul class="ledger-bullets">
+                <li>Wrote SQL scripts for data cleaning, database management, and data analysis.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <!-- 03 Selected Publications -->
+      <section class="section" id="publications" aria-labelledby="heading-pubs">
+        <div class="section-head">
+          <div class="section-label">
+            <span class="section-index" aria-hidden="true">03</span>
+            <h2 id="heading-pubs">Selected Publications</h2>
+          </div>
+          <a class="section-more" href="research.html">All 9 papers &amp; thesis &rarr;</a>
+        </div>
+
+        <ol class="selected-pubs">
+          <li class="pub-row">
+            <div class="pub-year">2022</div>
+            <div>
+              <p class="pub-title">Medical Symptom Detection in Intelligent Pre-Consultation using Bi-directional Hard-Negative Noise Contrastive Estimation</p>
+              <p class="pub-authors"><strong>Shiwei Zhang</strong>, Jichao Sun, Yu Huang, Xueqi Ding, and Yefeng Zheng</p>
+              <p class="pub-venue">Proceedings of the 28th ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)</p>
+              <div class="pub-meta-row">
+                <span class="pub-links">
+                  <a href="img/Medical_Symptom_Detection.pdf">Paper</a>
+                  <a href="https://github.com/zswvivi/bihardnce" rel="noopener">Code</a>
+                </span>
+              </div>
+            </div>
+          </li>
+
+          <li class="pub-row">
+            <div class="pub-year">2022</div>
+            <div>
+              <p class="pub-title">Prompt Combines Paraphrase: Teaching Pre-trained Models to Understand Rare Biomedical Words</p>
+              <p class="pub-authors">Haochun Wang, Chi Liu, Nuwa Xi, Sendong Zhao, Meizhi Ju, <strong>Shiwei Zhang</strong>, Ziheng Zhang, Yefeng Zheng, Bing Qin, and Ting Liu</p>
+              <p class="pub-venue">Proceedings of the 29th International Conference on Computational Linguistics (COLING)</p>
+              <div class="pub-meta-row">
+                <span class="pub-links">
+                  <a href="https://arxiv.org/pdf/2209.06453" rel="noopener">Paper</a>
+                </span>
+              </div>
+            </div>
+          </li>
+
+          <li class="pub-row">
+            <div class="pub-year">2020</div>
+            <div>
+              <p class="pub-title">Less is More: Rejecting Unreliable Reviews for Product Question Answering</p>
+              <p class="pub-authors"><strong>Shiwei Zhang</strong>, Xiuzhen Zhang, Jey Han Lau, Jeffrey Chan, and Cecile Paris</p>
+              <p class="pub-venue">European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases (ECML-PKDD)</p>
+              <div class="pub-meta-row">
+                <span class="pub-links">
+                  <a href="img/pqa02.pdf">Paper</a>
+                  <a href="https://github.com/zswvivi/ecml_pqa" rel="noopener">Code</a>
+                </span>
+              </div>
+            </div>
+          </li>
+
+          <li class="pub-row">
+            <div class="pub-year">2019</div>
+            <div>
+              <p class="pub-title">Discovering Relevant Reviews for Answering Product-related Queries</p>
+              <p class="pub-authors"><strong>Shiwei Zhang</strong>, Jey Han Lau, Xiuzhen Zhang, Jeffrey Chan, and Cecile Paris</p>
+              <p class="pub-venue">IEEE International Conference on Data Mining (ICDM)</p>
+              <div class="pub-meta-row">
+                <span class="pub-links">
+                  <a href="img/pqa01.pdf">Paper</a>
+                  <a href="https://github.com/zswvivi/icdm_pqa" rel="noopener">Code</a>
+                </span>
+              </div>
+            </div>
+          </li>
+
+          <li class="pub-row">
+            <div class="pub-year">2019</div>
+            <div>
+              <p class="pub-title">Irony Detection via Sentiment-based Transfer Learning</p>
+              <p class="pub-authors"><strong>Shiwei Zhang</strong>, Xiuzhen Zhang, Jeffrey Chan, and Paolo Rosso</p>
+              <p class="pub-venue">Information Processing &amp; Management</p>
+              <div class="pub-meta-row">
+                <span class="honor-tag">Best Paper Award</span>
+                <span class="pub-links">
+                  <a href="img/Irony_Detection.pdf">Paper</a>
+                  <a href="img/ipm_certificate.pdf">Certificate</a>
+                </span>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <!-- 04 Education -->
+      <section class="section" id="education" aria-labelledby="heading-education">
+        <div class="section-head">
+          <div class="section-label">
+            <span class="section-index" aria-hidden="true">04</span>
+            <h2 id="heading-education">Education</h2>
+          </div>
+        </div>
+
+        <ol class="ledger">
+          <li class="ledger-item">
+            <div class="ledger-date">2016.06 – 2021.03</div>
+            <div>
+              <h3 class="ledger-role">Ph.D. in Computer Science</h3>
+              <p class="ledger-org">RMIT University, Melbourne, Australia</p>
+              <p class="ledger-detail">
+                Dissertation: <a href="img/Dissertation.pdf">Mining User-Generated Texts via Neural Classification</a>.
+                Supervisors: Prof. Xiuzhen (Jenny) Zhang, Dr. Jey Han Lau, Assoc. Prof. Jeffrey Chan, and Dr. Cecile Paris.
+              </p>
+            </div>
+          </li>
+
+          <li class="ledger-item">
+            <div class="ledger-date">2009.08 – 2012.03</div>
+            <div>
+              <h3 class="ledger-role">Master in Computer Science</h3>
+              <p class="ledger-org">The University of Melbourne, Melbourne, Australia</p>
+            </div>
+          </li>
+
+          <li class="ledger-item">
+            <div class="ledger-date">2003.09 – 2007.06</div>
+            <div>
+              <h3 class="ledger-role">Bachelor in Computer Science</h3>
+              <p class="ledger-org">Hunan University, Changsha, China</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <!-- 05 Honors & Technical Background -->
+      <section class="section" id="honors" aria-labelledby="heading-honors">
+        <div class="section-head">
+          <div class="section-label">
+            <span class="section-index" aria-hidden="true">05</span>
+            <h2 id="heading-honors">Honors &amp; Background</h2>
+          </div>
+        </div>
+
+        <div class="meta-ledger">
+          <div class="meta-label">Awards</div>
+          <ul class="meta-list">
+            <li><a href="img/ipm_certificate.pdf">Information Processing &amp; Management Best Paper Award</a></li>
+            <li><a href="img/melbourne_datathon.jpeg">1st Place, Melbourne Datathon</a></li>
+          </ul>
+
+          <div class="meta-label">Scholarships</div>
+          <ul class="meta-list">
+            <li>RMIT Research Stipend Scholarship</li>
+            <li>CSIRO Data61 Top-up Scholarship</li>
+          </ul>
+
+          <div class="meta-label">Focus &amp; Tools</div>
+          <ul class="meta-list">
+            <li><strong>NLP &amp; AI:</strong> Text generation, text matching, text classification, LLM agents, multi-model routing</li>
+            <li><strong>ML Frameworks:</strong> PyTorch, Hugging Face, TensorFlow, ComfyUI</li>
+            <li><strong>Engineering &amp; Data:</strong> Python, Linux, Docker, GitHub, AWS, Volcengine, R, Matplotlib; <a href="img/eCertificate_Java.pdf">Oracle Certified Java Developer</a>, <a href="img/eCertificate_SQL.pdf">Oracle Certified SQL Expert</a></li>
+          </ul>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Shiwei Zhang</p>
+      <div class="footer-links">
+        <a href="mailto:dr.shiwei.zhang@gmail.com">Email</a>
+        <a href="https://jadesignal.ai" rel="noopener">JadeSignal</a>
+        <a href="https://yusinan.com" rel="noopener">Yusinan</a>
+        <a href="https://scholar.google.com/citations?user=-RqIengAAAAJ&amp;hl=en" rel="noopener">Google Scholar</a>
+        <a href="https://github.com/zswvivi" rel="noopener">GitHub</a>
+        <a href="zh/index.html" lang="zh-Hans">简体中文</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/site.js" defer></script>
 </body>
-
 </html>

@@ -1,159 +1,145 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <!-- Metadata for the Webpage -->
   <meta charset="utf-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Shiwei Zhang, Ph.D.</title>
+  <title>AI Arts — Shiwei Zhang, Ph.D.</title>
+  <meta name="description" content="Selected Midjourney prompt experiments and generated images by Shiwei Zhang (张世伟).">
+  <link rel="canonical" href="https://zswvivi.github.io/arts.html">
+  <link rel="alternate" hreflang="en" href="https://zswvivi.github.io/arts.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://zswvivi.github.io/zh/arts.html">
 
-  <!-- Favicons -- We recommend this site for generating favicons: https://www.favicon-generator.org/ -->
-  <link rel="apple-touch-icon" sizes="57x57" href="favicons/apple-icon-57x57.png">
-  <link rel="apple-touch-icon" sizes="60x60" href="favicons/apple-icon-60x60.png">
-  <link rel="apple-touch-icon" sizes="72x72" href="favicons/apple-icon-72x72.png">
-  <link rel="apple-touch-icon" sizes="76x76" href="favicons/apple-icon-76x76.png">
-  <link rel="apple-touch-icon" sizes="114x114" href="favicons/apple-icon-114x114.png">
-  <link rel="apple-touch-icon" sizes="120x120" href="favicons/apple-icon-120x120.png">
-  <link rel="apple-touch-icon" sizes="144x144" href="favicons/apple-icon-144x144.png">
-  <link rel="apple-touch-icon" sizes="152x152" href="favicons/apple-icon-152x152.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="favicons/apple-icon-180x180.png">
-  <link rel="icon" type="image/png" sizes="192x192" href="favicons/android-icon-192x192.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="AI Arts — Shiwei Zhang, Ph.D.">
+  <meta property="og:description" content="Selected Midjourney prompt experiments and generated images by Shiwei Zhang.">
+  <meta property="og:url" content="https://zswvivi.github.io/arts.html">
+  <meta property="og:image" content="https://zswvivi.github.io/img/web/og-card.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/svg+xml" href="favicons/favicon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="favicons/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="96x96" href="favicons/favicon-96x96.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="favicons/favicon-16x16.png">
-  <meta name="msapplication-TileColor" content="#ffffff">
-  <meta name="msapplication-TileImage" content="favicons/ms-icon-144x144.png">
-  <meta name="theme-color" content="#ffffff">
+  <link rel="apple-touch-icon" sizes="180x180" href="favicons/apple-icon-180x180.png">
+  <meta name="theme-color" content="#F9F8F4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141412" media="(prefers-color-scheme: dark)">
 
-  <!-- Bootstrap CSS files-->
-  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css" integrity="sha384-HSMxcRTRxnN+Bdg0JdbxYKrThecOKuH5zCYotlSAcp1+c8xmyTe9GYg1l9a69psu" crossorigin="anonymous">
-
-  <!-- jQuery UI CSS (optional) -->
-  <link rel="stylesheet" href="https://ajax.googleapis.com/ajax/libs/jqueryui/1.12.1/themes/smoothness/jquery-ui.css">
-
-  <!-- Google web fonts -->
-  <link rel="preconnect" href="https://fonts.gstatic.com">
-  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
-
-  <!-- Font Awesome Web Icons -->
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css" integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
-
-  <!-- Academicons Courtesy of https://jpswalsh.github.io/academicons/ -->
-  <link rel="stylesheet" href="https://cdn.rawgit.com/jpswalsh/academicons/master/css/academicons.min.css">
-
-  <!-- Local styles -->
-  <link rel="stylesheet" href="css/main.css">
-
-  <style>
-    .panel-body {
-      background-color: #f6f7fb;
-    }
-
-    #projects .panel:hover {
-      box-shadow: 3px 3px 10px lightgray;
-    }
-
-    .panel-title {
-      font-weight: bold !important;
-    }
-  </style>
-
+  <script>(function(){try{var t=localStorage.getItem("site-theme");if(t==="light"||t==="dark"){document.documentElement.setAttribute("data-theme",t);}}catch(e){}})();</script>
+  <link rel="stylesheet" href="css/site.css">
 </head>
-
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <!-- navbar include -->
-  <div id="navbar-include"></div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-brand" href="index.html">
+        <span>Shiwei Zhang</span>
+        <span class="brand-sub" lang="zh-Hans">张世伟</span>
+      </a>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="research.html">Research</a>
+          <a href="projects.html">Projects</a>
+          <a href="arts.html" aria-current="page">Arts</a>
+        </nav>
+        <div class="header-controls">
+          <a class="lang-switch" href="zh/arts.html" lang="zh-Hans" hreflang="zh-Hans" aria-label="Switch to Simplified Chinese">中文</a>
+          <button
+            id="theme-toggle"
+            class="theme-toggle"
+            type="button"
+            aria-label="Switch to dark mode"
+            data-label-light="Switch to light mode"
+            data-label-dark="Switch to dark mode"
+          >
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+            </svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
 
-  <div class="spacer-div-3 hidden-xs hidden-xs"></div>
+  <main id="main-content">
+    <div class="container">
 
-  <!-- Main content    -->
-  <div id="main-container" class="container">
-
-    <div class="row">
-      <div class="col-sm-12">
+      <header class="page-header">
         <h1>AI Arts</h1>
+        <p class="page-intro">
+          A small archive of prompt-driven image experiments created with Midjourney.
+        </p>
+      </header>
+
+      <div class="art-list">
+        <article class="art-item">
+          <figure class="art-frame">
+            <picture>
+              <source srcset="img/web/art-robot.webp" type="image/webp">
+              <img src="img/robot.png" alt="A robot draped in pink roses looking over a futuristic city skyline" width="1024" height="1024" fetchpriority="high">
+            </picture>
+          </figure>
+          <div class="art-meta">
+            <p class="art-number">01</p>
+            <h2 class="art-title">Roses &amp; Steel</h2>
+            <p class="art-prompt-label">Prompt</p>
+            <p class="art-prompt">A cute robot is covered by pink roses, and a hyper-punk city as the background.</p>
+            <p class="art-tool"><strong>Platform / Model:</strong> Midjourney</p>
+          </div>
+        </article>
+
+        <article class="art-item">
+          <figure class="art-frame">
+            <picture>
+              <source srcset="img/web/art-dogs.webp" type="image/webp">
+              <img src="img/dogs.png" alt="Portrait of three dogs of different ages set against a dark studio background" width="1024" height="1024" loading="lazy">
+            </picture>
+          </figure>
+          <div class="art-meta">
+            <p class="art-number">02</p>
+            <h2 class="art-title">Three Ages</h2>
+            <p class="art-prompt-label">Prompt</p>
+            <p class="art-prompt">Creating an image that portrays a trio of canines: a youthful pup exhibiting ceaseless inquisitiveness, a middle-aged dog that is diligent and revels in discovery, and an elderly dog that approaches everything with a tranquil disposition and is not easily startled.</p>
+            <p class="art-tool"><strong>Platform / Model:</strong> Midjourney</p>
+          </div>
+        </article>
+
+        <article class="art-item">
+          <figure class="art-frame">
+            <picture>
+              <source srcset="img/web/art-monkey-king.webp" type="image/webp">
+              <img src="img/monkey_king.png" alt="The Monkey King and his companions advancing westward through a sandstorm" width="1024" height="1024" loading="lazy">
+            </picture>
+          </figure>
+          <div class="art-meta">
+            <p class="art-number">03</p>
+            <h2 class="art-title">Journey West</h2>
+            <p class="art-prompt-label">Prompt</p>
+            <p class="art-prompt">The Monkey King and his companions, including a white horse, a pig fighter, a monk fighter, and their master monk, are pushing ahead toward the west amidst a sandstorm.</p>
+            <p class="art-tool"><strong>Platform / Model:</strong> Midjourney</p>
+          </div>
+        </article>
       </div>
 
     </div>
+  </main>
 
-
-<div class="image-container">
-  <img src="./img/robot.png" alt="Cute robot">
-  <div class="description">
-    <p><strong>Prompt</strong>: A cute robot is covered by pink roses, and a hyper-punk city as the background.</p>
-    <p><strong>Platform/Model</strong>: Midjourney</p>
-  </div>
-</div>
-
-  <hr>
-
-<div class="image-container">
-  <img src="./img/dogs.png" alt="dogs">
-  <div class="description">
-    <p><strong>Prompt</strong>: Creating an image that portrays a trio of canines: a youthful pup exhibiting ceaseless inquisitiveness, a middle - aged dog that is diligent and revels in discovery, and an elderly dog that approaches everything with a tranquil disposition and is not easily startled.</p>
-    <p><strong>Platform/Model</strong>: Midjourney</p>
-  </div>
-</div>
-
-  <hr>
-
-<div class="image-container">
-  <img src="./img/monkey_king.png" alt="dogs">
-  <div class="description">
-    <p><strong>Prompt</strong>: The Monkey King and his companions, including a white horse, a pig fighter, a monk fighter, and their master monk, are pushing ahead toward the west amidst a sandstorm.</p>
-    <p><strong>Platform/Model</strong>: Midjourney</p>
-  </div>
-</div>
-
-      		</div>
-      	</div>
-
-      	</div>
-
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Shiwei Zhang</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="research.html">Research</a>
+        <a href="projects.html">Projects</a>
+        <a href="mailto:dr.shiwei.zhang@gmail.com">Email</a>
+        <a href="zh/arts.html" lang="zh-Hans">简体中文</a>
       </div>
-      <!-- row -->
+    </div>
+  </footer>
 
-  </div>
-
-  <!-- Back-to-top button -->
-  <a role="button" id="topper" data-toggle="tooltip" data-placement="top" title="Top" class="btn scroll-link" href="#top"><i class="fa fa-fw fa-2x fa-caret-up" aria-hidden="true"></i></a>
-
-  <!-- footer include -->
-  <div w3-include-html="footer.html"></div>
-
-  <!-- jQuery -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
-
-  <!-- Bootstrap JS Library -->
-  <script src="https://stackpath.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js" integrity="sha384-aJ21OjlMXNL5UyIl/XNwTMqvzeRMZH2w8c5cRVpzpU8Y5bApTppSuUkhZXN0VxHd" crossorigin="anonymous"></script>
-
-  <!-- html file include script | used for navbar and footer -->
-  <script src="js/w3data.js"></script>
-  <script>
-    w3IncludeHTML()
-  </script>
-
-  <!-- Local scripts -->
-  <script src="js/main.js"></script>
-
-  <script>
-
-  $(document).ready(function() {
-
-    $("#navbar-include").load("navbar.html", function() {
-
-      $("#home").removeClass("active");
-      $("#arts").addClass("active");
-
-    });
-
-  });
-
-
-  </script>
-
+  <script src="js/site.js" defer></script>
 </body>
-
 </html>
